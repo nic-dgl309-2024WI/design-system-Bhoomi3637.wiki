@@ -43,6 +43,35 @@ Jackie ,a new entrepreneur needs a way to identify and understand the planting b
 * Copyright © 2024
 
 ### Home page
-* 
+* Hero section
+* promotion
+* About us
+* Announcement
+* How to get gift Certificate
+* Why people know us
+* Call to action
+
+### FAQ AND Gift Certificate
+* How to get Gift Certificate
+* Your Personal Touch: Customizing Gift Certificates
+* Planting Tips for Trees and Shrubs
+   * Nurturing Nature: Before Planting Guidelines
+   * In the Dirt: Step-by-Step Planting Guide
+   * Post-Planting Care Essentials
+* order and Delivery
+* Plant Spacing
+
+### Product
+* Browse Our Plant Collection
+* Important Note for Visitor
+* Trees and Shrubs
+* Perennials and Annuals
+* Peak Season Note
+* Soil and Fertilizers
+
+
+
+
+
  
 
