@@ -73,6 +73,11 @@ Jackie ,a new entrepreneur needs a way to identify and understand the planting b
 * Perennials and Annuals
 * Peak Season Note
 * Soil and Fertilizers
+
+### Testimonial
+* Customer Testimonials: Growing Gardens, Building Relationships
+* Customer's review
+* Call to Action
  
 ### About Us
 * Brief Description about nursery
