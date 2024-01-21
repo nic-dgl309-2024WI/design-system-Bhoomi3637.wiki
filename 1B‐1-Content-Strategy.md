@@ -44,7 +44,12 @@ Jackie ,a new entrepreneur needs a way to identify and understand the planting b
 
 ### Home page
 * Hero section
-* promotion
+  * Attractive slider with plant photos
+  * Welcoming message
+  * Call to Action(Explore our Space)
+* Promotion
+  * Promotion offer on different plant
+  * Call to Action(Order Today)
 * About us
 * Announcement
 * How to get gift Certificate
@@ -68,6 +73,12 @@ Jackie ,a new entrepreneur needs a way to identify and understand the planting b
 * Perennials and Annuals
 * Peak Season Note
 * Soil and Fertilizers
+
+### Contact
+* Contact Information
+* Contact form
+* Call to action
+* Google Map
 
 
 
