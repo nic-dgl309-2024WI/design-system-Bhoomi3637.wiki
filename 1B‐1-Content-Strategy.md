@@ -73,6 +73,11 @@ Jackie ,a new entrepreneur needs a way to identify and understand the planting b
 * Perennials and Annuals
 * Peak Season Note
 * Soil and Fertilizers
+ 
+### About Us
+* Brief Description about nursery
+* Our Story
+* Annette's Favorites
 
 ### Contact
 * Contact Information
