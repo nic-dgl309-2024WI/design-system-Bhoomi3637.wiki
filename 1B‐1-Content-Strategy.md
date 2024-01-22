@@ -2,9 +2,10 @@
 
 
 ## Business goals
-* sell product
-* attract customer
-* focus on advertising
+* Sales and Revenue Growth
+* Customer Satisfaction
+* Product awareness
+
 ##  User personas
 ## Josie
 she is old retired women. she now dedicates her time to nurturing a diverse array of plants in her home garden near the Outback Nursery. Passionate about local flora and sustainability, Josie actively engages with the community, sharing her knowledge and enthusiasm. With a keen eye for botanical beauty, she transforms her surroundings into a blossoming haven during her well-deserved retirement.
@@ -33,7 +34,7 @@ Jackie ,a new entrepreneur needs a way to identify and understand the planting b
    * FAQs & Gift Certificates
    * Testimonials
    * Contact
-   * Annette's Favorites
+   * About us
 * Search bar
 
 2. Footer
@@ -56,14 +57,14 @@ Jackie ,a new entrepreneur needs a way to identify and understand the planting b
 * Why people know us
 * Call to action
 
-### FAQ AND Gift Certificate
+### FAQ & Gift Certificate
 * How to get Gift Certificate
 * Your Personal Touch: Customizing Gift Certificates
 * Planting Tips for Trees and Shrubs
    * Nurturing Nature: Before Planting Guidelines
    * In the Dirt: Step-by-Step Planting Guide
    * Post-Planting Care Essentials
-* order and Delivery
+* Order and Delivery
 * Plant Spacing
 
 ### Product
