@@ -4,14 +4,15 @@
 ## Business goals
 * Sales and Revenue Growth
 * Customer Satisfaction
-* Product awareness
+* Create Gardening Community
+* Persuade customer to visit the nursery
 
 ##  User personas
-## Josie
+###  Josie
 she is old retired women. she now dedicates her time to nurturing a diverse array of plants in her home garden near the Outback Nursery. Passionate about local flora and sustainability, Josie actively engages with the community, sharing her knowledge and enthusiasm. With a keen eye for botanical beauty, she transforms her surroundings into a blossoming haven during her well-deserved retirement.
-## Sam 
+### Sam 
 Sam, a 22-year-old Botany student in Canada, passionately explores hands-on learning at Outback Nursery.  Sam seeks opportunities to apply theoretical knowledge to practical settings, making Outback Nursery an ideal place for exploration. Sam values a nurturing environment for personal growth and academic pursuits, actively contributing to sustainable practices within the local nursery community.
-## Jackie
+### Jackie
 Jackie is a dynamic entrepreneur with a keen interest in the green industry runs a gardening and landscaping business, relying on Outback Nursery for diverse flora tailored to the unique Outback environment. Valuing efficiency, quality, and sustainability, Jackie, with an eye for innovative landscaping, creates visually stunning projects that harmonize with the local ecosystem. A frequent customer, she appreciates Outback Nursery's commitment to providing top-notch products and expertise, crucial for her thriving entrepreneurial endeavors.
 ## Need statements
 Josie, a home gardener, need a way to beautify her garden with different plants so that she can elevate her leisure time enjoyment.
@@ -30,11 +31,10 @@ Jackie ,a new entrepreneur needs a way to identify and understand the planting b
 * logo
 * Navigation
    * Home
-   * Product List
-   * FAQs & Gift Certificates
-   * Testimonials
-   * Contact
+   * Product
+   * Resources
    * About us
+   * Contact
 * Search bar
 
 2. Footer
@@ -53,37 +53,40 @@ Jackie ,a new entrepreneur needs a way to identify and understand the planting b
   * Call to Action(Order Today)
 * About us
 * Announcement
-* How to get gift Certificate
-* Why people know us
-* Call to action
-
-### FAQ & Gift Certificate
-* How to get Gift Certificate
-* Your Personal Touch: Customizing Gift Certificates
-* Planting Tips for Trees and Shrubs
-   * Nurturing Nature: Before Planting Guidelines
-   * In the Dirt: Step-by-Step Planting Guide
-   * Post-Planting Care Essentials
-* Order and Delivery
-* Plant Spacing
+* Claim Your Gift Certificate Today!
+* Testimonial
+* join our green community
 
 ### Product
 * Browse Our Plant Collection
 * Important Note for Visitor
 * Trees and Shrubs
-* Perennials and Annuals
-* Peak Season Note
+    * Trees(Find your Tree)
+    * Shrubs
+    * Perennials and Annuals
+* Claim your Gift Certificate today in three easy steps!
+    * Your Personal Touch: Customizing Gift Certificates
+* Annette's Favorites
+* garden essential
 * Soil and Fertilizers
 
-### Testimonial
-* Customer Testimonials: Growing Gardens, Building Relationships
-* Customer's review
-* Call to Action
- 
+### Resources
+* Blog & news
+* delivery and order
+* Explore Tree Planting Tips and Resources Online!
+* FAQ
+  * Planting Tips for Trees and Shrubs
+  * Nurturing Nature: Before Planting Guidelines
+  * In the Dirt: Step-by-Step Planting Guide
+  * Post-Planting Care Essential
+
 ### About Us
 * Brief Description about nursery
-* Our Story
-* Annette's Favorites
+* Our Story(Discover Our Journey)
+* Meet Our Team
+* Our Mission
+* Explore Our Milestones
+ 
 
 ### Contact
 * Contact Information
