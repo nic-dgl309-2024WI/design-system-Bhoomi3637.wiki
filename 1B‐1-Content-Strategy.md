@@ -58,27 +58,27 @@ Jackie ,a new entrepreneur needs a way to identify and understand the planting b
 * join our green community
 
 ### Product
-* Browse Our Plant Collection
+* Glorify Your Garden
 * Important Note for Visitor
 * Trees and Shrubs
-    * Trees(Find your Tree)
-    * Shrubs
+    * Trees(Find your Happiness)
+    * Shrubs (Find your Happiness)
     * Perennials and Annuals
 * Claim your Gift Certificate today in three easy steps!
     * Your Personal Touch: Customizing Gift Certificates
-* Annette's Favorites
-* garden essential
+* Annette's Favorites(Annette's Plant Collection)
+* Garden essential
 * Soil and Fertilizers
 
 ### Resources
 * Blog & news
-* delivery and order
+* Delivery and order
 * Explore Tree Planting Tips and Resources Online!
 * FAQ
   * Planting Tips for Trees and Shrubs
-  * Nurturing Nature: Before Planting Guidelines
-  * In the Dirt: Step-by-Step Planting Guide
-  * Post-Planting Care Essential
+    * Nurturing Nature: Before Planting Guidelines
+    * In the Dirt: Step-by-Step Planting Guide
+    * Post-Planting Care Essential
 
 ### About Us
 * Brief Description about nursery
