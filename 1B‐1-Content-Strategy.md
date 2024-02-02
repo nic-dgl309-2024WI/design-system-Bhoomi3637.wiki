@@ -50,12 +50,12 @@ Jackie ,a new entrepreneur needs a way to identify and understand the planting b
   * Call to Action(Explore our Space)
 * Promotion
   * Promotion offer on different plant
-  * Call to Action(Order Today)
+  *  Call to Action(Secure Your Discounted Trees)
 * About us
 * Announcement
 * Claim Your Gift Certificate Today!
 * Testimonial
-* join our green community
+* Join our green community
 
 ### Product
 * Glorify Your Garden
@@ -72,7 +72,7 @@ Jackie ,a new entrepreneur needs a way to identify and understand the planting b
 
 ### Resources
 * Blog & news
-* Delivery and order
+* Delivery and Order
 * Explore Tree Planting Tips and Resources Online!
 * FAQ
   * Planting Tips for Trees and Shrubs
