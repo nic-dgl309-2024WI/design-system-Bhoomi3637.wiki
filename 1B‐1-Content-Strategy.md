@@ -63,7 +63,6 @@ Jackie ,a new entrepreneur needs a way to identify and understand the planting b
 * Trees and Shrubs
     * Trees(Find your Happiness)
     * Shrubs (Find your Happiness)
-    * Perennials and Annuals
 * Claim your Gift Certificate today in three easy steps!
     * Your Personal Touch: Customizing Gift Certificates
 * Annette's Favorites(Annette's Plant Collection)
