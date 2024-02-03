@@ -76,7 +76,6 @@ Jackie ,a new entrepreneur needs a way to identify and understand the planting b
 
 ### About Us
 * Our Story(Discover Our Journey)
-* Meet Our Team
 * Our Mission
 * Explore Our Milestones
 * Testimonials
