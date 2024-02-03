@@ -7,13 +7,19 @@
 ## Feedback
   * Appropriate business goal
   * Generic CTA
-  * Content - homepage
-  * Content - pages
-  * Content - universal content
+  * Content - homepage (Home page is an outline / directory of every page on the site.)
+  * Content - pages(Content on pages matches where a user would look for information) 
+  * Content - universal content(Navbar is organized logically. Content is ranked in importance from left to right.)
   * Sitemap
  
 ## Revisions
+* I add business goal such as “Create a gardening community” and “Persuade customers to visit the nursery” which appropriate for website.
+* I add “Join our green community” in homepage which directly link to contact page and “Find your tree” which get user to in trees page instead of using generic CTA such as "shop Now" and "Get Now".
 * 
+
+
+
+
 * Creative CTA add in every section.
 
 ## Reflection
