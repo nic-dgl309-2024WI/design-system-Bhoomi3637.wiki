@@ -19,7 +19,8 @@
   * Testimonials in Homepage
   * Gift Certificate information in product page
   * Blog & News, Delivery & Order, Online resources, FAQ Sections in Resources Page
-* In Navbar Content should be ranked in importance from left to right i.e. Home, Product. Resources, About us, Contact
+* In Navbar Content should be ranked in importance from left to right i.e. Home, Product. Resources, About us, Contact.
+* Sitemap draw according to content strategies. 
 
 ## Reflection
 * It is gratifying to note the diverse areas of learning you have engaged in, encompassing the significance of meticulous Git commits, the alignment of 
