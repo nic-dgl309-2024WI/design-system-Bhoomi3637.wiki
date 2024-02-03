@@ -44,12 +44,8 @@ Jackie ,a new entrepreneur needs a way to identify and understand the planting b
 * Copyright © 2024
 
 ### Home page
-* Hero section
-  * Attractive slider with plant photos
-  * Welcoming message
-  * Call to Action(Explore our Space)
+* Hero section(Explore our Space)
 * Promotion
-  * Promotion offer on different plant
   *  Call to Action(Secure Your Discounted Trees)
 * About us
 * Announcement
@@ -67,7 +63,6 @@ Jackie ,a new entrepreneur needs a way to identify and understand the planting b
     * Your Personal Touch: Customizing Gift Certificates
 * Annette's Favorites(Annette's Plant Collection)
 * Garden essential
-* Soil and Fertilizers
 
 ### Resources
 * Blog & news
@@ -80,11 +75,11 @@ Jackie ,a new entrepreneur needs a way to identify and understand the planting b
     * Post-Planting Care Essential
 
 ### About Us
-* Brief Description about nursery
 * Our Story(Discover Our Journey)
 * Meet Our Team
 * Our Mission
 * Explore Our Milestones
+* Testimonials
  
 
 ### Contact
