@@ -70,8 +70,8 @@ Jackie ,a new entrepreneur needs a way to identify and understand the planting b
 * Explore Tree Planting Tips and Resources Online!
 * FAQ
   * Planting Tips for Trees and Shrubs
-    * Nurturing Nature: Before Planting Guidelines
-    * In the Dirt: Step-by-Step Planting Guide
+    * Before Planting Guidelines
+    * Step-by-Step Planting Guide
     * Post-Planting Care Essential
 
 ### About Us
