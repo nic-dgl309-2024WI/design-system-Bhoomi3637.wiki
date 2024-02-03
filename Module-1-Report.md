@@ -15,7 +15,10 @@
 ## Revisions
 * I add business goal such as “Create a gardening community” and “Persuade customers to visit the nursery” which appropriate for website.
 * I add “Join our green community” in homepage which directly link to contact page and “Find your tree” which get user to in trees page instead of using generic CTA such as "shop Now" and "Get Now".
-* 
+* Content on pages matches where user easily navigate so I add different section in appropriate page.
+  * Testimonials in Homepage
+  * Gift Certificate information in product page
+  * 
 
 
 
