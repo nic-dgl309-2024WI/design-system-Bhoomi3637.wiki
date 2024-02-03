@@ -18,11 +18,7 @@
 * Content on pages matches where user easily navigate so I add different section in appropriate page.
   * Testimonials in Homepage
   * Gift Certificate information in product page
-  * 
-
-
-
-
-* Creative CTA add in every section.
+  * Blog & News, Delivery & Order, Online resources, FAQ Sections in Resources Page
+* In Navbar Content should be ranked in importance from left to right i.e 
 
 ## Reflection
