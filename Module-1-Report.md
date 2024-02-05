@@ -19,11 +19,11 @@
   * Testimonials in Homepage
   * Gift Certificate information in product page
   * Blog & News, Delivery & Order, Online resources, FAQ Sections in Resources Page
+  * Testimonial in About Us page also
 * In Navbar Content should be ranked in importance from left to right i.e. Home, Product. Resources, About us, Contact.
 * Sitemap draw according to content strategies. 
 
 ## Reflection
-* It is gratifying to note the diverse areas of learning you have engaged in, encompassing the significance of meticulous Git commits, the alignment of 
-  business objectives, and the art of structuring content effectively. 
-* Notably, a pivotal improvement lies in ensuring content coherence with user expectations, thereby enhancing accessibility and usability. 
-* Your conscientious efforts, coupled with the incorporation of feedback, reflect a commendable commitment to refinement and excellence.
+*I gain knowledge about several topics, including the significance of git commits, what the business objective should be, and how to organize content effectively.
+* I did something different: the content should be arranged such that users may navigate it with ease.
+* I believe I did a good job on the project based on your feedback, and I'm eager to learn new techniques and subjects that will be useful for future projects.
