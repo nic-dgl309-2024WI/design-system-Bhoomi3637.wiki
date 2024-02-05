@@ -39,7 +39,7 @@ Jackie ,a new entrepreneur needs a way to identify and understand the planting b
 
 2. Footer
 * logo
-* Navigation
+* Quick Links
 * Social media icons and link
 * Copyright © 2024
 
