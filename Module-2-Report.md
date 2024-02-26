@@ -8,11 +8,11 @@ Template Page
 * Design System page is not active.
 
 Color Page 
-* Color selection is not appropriate for client.
-* Difficult to understand the uses from description.
+* The chosen color scheme doesn't meet the client's expectations
+* Descriptions of color usage are unclear and need improvement.
 
 Typography Page
-* Link is not active on page.
+* Links on the page aren't functional.
 * Example of each font to understand difference between fonts.
 
 Code
