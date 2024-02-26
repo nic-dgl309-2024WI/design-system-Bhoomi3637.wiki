@@ -27,14 +27,14 @@
 
 ### Color Page
 * I change all the colors and add natural color to the templet.
-    * primary-text: #fff;
-    * primary-bg: #E4D9DB;
-    * secondary-text: #2a2b41;
+    * primary-text: #78454f;
+    * primary-bg: #f1eced;
+    * secondary-text: #fff;
     * secondary-bg: #78454f;
-    * accent: #5E3838;
+    * accent: #5e3838;
     * light: #a6eae2;
-    * nuetral:#F1ECED;
-    * nuetral2 :#D6C7CA; 
+    * nuetral: #e4d9db;
+    * nuetral-light: #d6c7ca; 
 * I change the layout and change the description for better understanding.
 
 ### Typography Page
