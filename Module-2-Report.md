@@ -34,6 +34,16 @@ Color Page
     * light: #a6eae2;
     * nuetral:#F1ECED;
     * nuetral2 :#D6C7CA; 
+* I change the layout and change the description for better understanding.
+
+Typography Page
+* I add active class to typography page
+* I've also included ample examples of utility classes to help illustrate how fonts appear when rendered.
+
+Code
+* I've ensured that I've applied BEM classes consistently and accurately based on my understanding.
+* Comments have been included for both CSS rulesets and HTML elements.
+* Variables have been utilized consistently across the code instead of hexadecimal codes. 
 
 
 ## Reflection
