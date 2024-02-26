@@ -47,3 +47,5 @@ Code
 
 
 ## Reflection
+
+During this part, I learned a lot of new things. Getting the hang of BEM methodology was especially helpful because it makes the code easier for others to understand. Also, I now understand the importance of utility classes, which I think will come in handy for my future projects. Overall, I'm really happy with how much I've learned and how far I've come with this project.
