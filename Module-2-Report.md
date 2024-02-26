@@ -1,30 +1,31 @@
 # Report and project revisions
 ## Tasks
-* Color Page
-* Typography page
+* Design  system templet
+* Color and accessibility.
+* Typography and accessibility
 
 ## Feedback
-Template Page
+### Template Page
 * Design System page is not active.
 
-Color Page 
+### Color Page
 * The chosen color scheme doesn't meet the client's expectations
 * Descriptions of color usage are unclear and need improvement.
 
-Typography Page
+### Typography Page
 * Links on the page aren't functional.
 * Example of each font to understand difference between fonts.
 
-Code
+### Code
 * BEM not used correctly and consistently.
 * comments for CSS ruleset and HTML.
 * Use of variable throughout the code. 
 ## Revisions
 
-Template Page
+### Template Page
 * I add active class to Design system.
 
-Color Page
+### Color Page
 * I change all the colors and add natural color to the templet.
     * primary-text: #fff;
     * primary-bg: #E4D9DB;
@@ -36,11 +37,11 @@ Color Page
     * nuetral2 :#D6C7CA; 
 * I change the layout and change the description for better understanding.
 
-Typography Page
+### Typography Page
 * I add active class to typography page
 * I've also included ample examples of utility classes to help illustrate how fonts appear when rendered.
 
-Code
+### Code
 * I've ensured that I've applied BEM classes consistently and accurately based on my understanding.
 * Comments have been included for both CSS rulesets and HTML elements.
 * Variables have been utilized consistently across the code instead of hexadecimal codes. 
