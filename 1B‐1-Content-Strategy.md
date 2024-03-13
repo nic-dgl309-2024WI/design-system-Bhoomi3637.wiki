@@ -48,7 +48,7 @@ Jackie ,a new entrepreneur needs a way to identify and understand the planting b
 * Promotion
   *  Call to Action(Secure Your Discounted Trees)
 * About us
-* Announcement
+* Product
 * Claim Your Gift Certificate Today!
 * Testimonial
 * Join our green community
