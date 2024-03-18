@@ -21,8 +21,9 @@
 * Include namespaces in the design.system.css file.
 * I removed the example from the Spacing Page.
 * Ensure that cards on both the color and typography pages share the same style and color. 
-* 
+* I tried to content center within designated content area.
 * About me Page:
     * Adjust the image width to fit the container for both mobile and desktop views
     * Limit the paragraph width to 60-80 characters to make it easier to read.
+    * Apply styling to the list which enhance Readability.
 ## Reflection
