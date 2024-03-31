@@ -30,29 +30,32 @@ Jackie ,a new entrepreneur needs a way to identify and understand the planting b
 1. Header
 * logo
 * Navigation
-   * Home
    * Product
+   * Services
    * Resources
    * About us
    * Contact
-* Search bar
+
 
 2. Footer
 * logo
-* Quick Links
 * Social media icons and link
 * Copyright © 2024
 
 ### Home page
-* Hero section(Explore our Space)
 * Promotion
   *  Call to Action(Secure Your Discounted Trees)
-* About us
+* Hero section(Explore our Space)
 * Product
-* Claim Your Gift Certificate Today!
-* Testimonial
-* Join our green community
-
+  * Our Best Seller(Glorify Your Garden)
+  * Our Plant Category(Discover Plant Category)
+* Services
+* Recourses
+* About us
+   * Our Story(Uncover our vision)
+   *  Testimonial (Discover Valuable Feedback)
+* Contact Us
+  
 ### Product
 * Glorify Your Garden
 * Important Note for Visitor
