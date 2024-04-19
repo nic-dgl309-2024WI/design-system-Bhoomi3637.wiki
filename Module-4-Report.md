@@ -21,6 +21,7 @@
 * I've incorporated and fine-tuned vertical spacing to enhance the interface's overall appearance and usability.
 * I've made improvements to the mobile view that were initially lacking.
 * I've implemented namespacing for class names to enhance clarity and organization within the codebase.
+* I accidentally made some spelling and grammar mistakes, but I've updated and rectified them.
 ## Reflection
 ## Bonus Revisions
  * I've changed how I plan and organize content to better match the layout and structure shown in the wireframe. This adjustment ensures that my content fits well with the HTML structure I've created, creating a smooth and cohesive user experience.
