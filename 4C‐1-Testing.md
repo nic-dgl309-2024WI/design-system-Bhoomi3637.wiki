@@ -1,5 +1,19 @@
 # Testing Outback Nursery home page
 ## Quality Assurance Testing 
+* Navigation:
+   The navigation links on Outback Nursery's website function correctly in both desktop and mobile views, directing users to the "Coming Soon" page as 
+   intended.
+* Functionality
+   All functionalities on the website are operating as expected. The hero section features an automatic slider, the product section carousel responds to 
+   arrow clicks, and the accordion functions correctly. Additionally, pagination in the mobile view is working seamlessly. Lastly, clicking the submit 
+   button in the form redirects to the hero section. In summary, everything is functioning as intended.
+* Content 
+  It appears to me that all spellings and grammar are accurate.  
+* Images 
+Yes, they are accurately placed in relation to the page content.
+* Brand consistency 
+Yes, consistent styles are applied throughout the product. Buttons, links, decorative elements, and other components maintain uniform appearance and functionality as users navigate through the product.
+
 ## HTML and CSS code validation
 ### HTML:Before
 <img src="https://github.com/nic-dgl309-2024WI/design-system-Bhoomi3637/assets/144162455/08c2646c-9992-4fd2-9b14-af92f4b1894f" alt="html and css" width ="600">
