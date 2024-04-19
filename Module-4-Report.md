@@ -16,6 +16,8 @@
 * Spelling and grammar
 
 ## Revisions
+* I've updated the class names and adopted the BEM (Block Element Modifier) methodology for naming classes, aiming to enhance clarity and comprehension in the code structure.
+*  I've eliminated horizontal spacing and introduced margin where necessary to ensure appropriate spacing throughout.
 ## Reflection
 ## Bonus Revisions
  * I've changed how I plan and organize content to better match the layout and structure shown in the wireframe. This adjustment ensures that my content fits well with the HTML structure I've created, creating a smooth and cohesive user experience.
